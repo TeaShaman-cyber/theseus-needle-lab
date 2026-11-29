@@ -1,237 +1,277 @@
 {
   "candidates": [
     {
-      "candidate_id": "b1a717800529d9f05ad07914502b90d4a1a73c17e6b99aeceb3e8491be5c43c1",
+      "candidate_id": "0e5dc63df81f0eeccb722a080f1d1cff9b416d142d46b81e8491ba466fbe11aa",
       "canonical_url": "https://github.com/duan78/CoralTPU-Reborn",
-      "content_fingerprint": "commit:f54397c02c35bc877a4a5455c25eaf6c7e941dcb",
+      "content_fingerprint": "commit:69d8857b39c36623e26ccd07874aaefe88c072f5",
       "discovery_route": "github_search:tiny-model",
-      "entity_seen_in_previous_snapshot": false,
+      "entity_seen_in_previous_snapshot": true,
       "matched_watch_lines": [
         "tiny-model"
       ],
-      "observed_at": "2026-11-28T21:52:12Z",
-      "published_or_pushed_at": "2026-11-28T21:47:24Z",
+      "observed_at": "2026-11-29T21:55:19Z",
+      "published_or_pushed_at": "2026-11-29T21:44:52Z",
       "seen_in_previous_snapshot": false,
       "source_class": "github_repo",
       "source_entity_id": "github-repo:1475720600",
       "source_id": "github-search:tiny-model",
       "source_identity": "duan78/CoralTPU-Reborn@main",
       "title": "duan78/CoralTPU-Reborn",
-      "upstream_revision": "f54397c02c35bc877a4a5455c25eaf6c7e941dcb"
+      "upstream_revision": "69d8857b39c36623e26ccd07874aaefe88c072f5"
     },
     {
-      "candidate_id": "a0e4549764e3354dbaf3adb243fa17d9f0f5059101bbd491ed8cd9e5b6575319",
-      "canonical_url": "https://github.com/duan78/NCSreborn",
-      "content_fingerprint": "commit:b5e6b805eecd739845aef317e2dae7bebf6c725d",
+      "candidate_id": "c1db12b7e7cfdc54e9492d572fb96f51f6a62c66dbe7b27d1e4e7aee4f4035c1",
+      "canonical_url": "https://github.com/tcorbettclark/edu-ai-suite",
+      "content_fingerprint": "commit:e7b78806ab68478784edab507af8412062649bab",
       "discovery_route": "github_search:tiny-model",
       "entity_seen_in_previous_snapshot": false,
       "matched_watch_lines": [
         "tiny-model"
       ],
-      "observed_at": "2026-11-28T21:52:12Z",
-      "published_or_pushed_at": "2026-11-28T21:19:08Z",
+      "observed_at": "2026-11-29T21:55:19Z",
+      "published_or_pushed_at": "2026-11-29T21:41:28Z",
       "seen_in_previous_snapshot": false,
       "source_class": "github_repo",
-      "source_entity_id": "github-repo:1475382184",
+      "source_entity_id": "github-repo:1464344749",
       "source_id": "github-search:tiny-model",
-      "source_identity": "duan78/NCSreborn@main",
-      "title": "duan78/NCSreborn",
-      "upstream_revision": "b5e6b805eecd739845aef317e2dae7bebf6c725d"
+      "source_identity": "tcorbettclark/edu-ai-suite@main",
+      "title": "tcorbettclark/edu-ai-suite",
+      "upstream_revision": "e7b78806ab68478784edab507af8412062649bab"
     },
     {
-      "candidate_id": "1bf0e0d4bc64b762805ce1f708a97d3a7778b8a837fab83f42dc4b043bf857da",
-      "canonical_url": "https://github.com/tigersoldier/llm-101",
-      "content_fingerprint": "commit:34e4a2abd8e601924d1df7a82186888e2b6681ad",
-      "discovery_route": "github_search:tiny-model",
-      "entity_seen_in_previous_snapshot": true,
-      "matched_watch_lines": [
-        "tiny-model"
-      ],
-      "observed_at": "2026-11-28T21:52:12Z",
-      "published_or_pushed_at": "2026-11-28T21:50:37Z",
-      "seen_in_previous_snapshot": false,
-      "source_class": "github_repo",
-      "source_entity_id": "github-repo:1436156855",
-      "source_id": "github-search:tiny-model",
-      "source_identity": "tigersoldier/llm-101@master",
-      "title": "tigersoldier/llm-101",
-      "upstream_revision": "34e4a2abd8e601924d1df7a82186888e2b6681ad"
-    },
-    {
-      "candidate_id": "3e24ad13cc3be642bd0a31eafd81ea99befb1090d31c85c120436e5b7a995666",
-      "canonical_url": "https://github.com/shettyadithyar76-prog/tinybench",
-      "content_fingerprint": "commit:e656e7d695ec91e095338cc200312dacfaaf349f",
-      "discovery_route": "github_search:tiny-model",
-      "entity_seen_in_previous_snapshot": false,
-      "matched_watch_lines": [
-        "tiny-model"
-      ],
-      "observed_at": "2026-11-28T21:52:12Z",
-      "published_or_pushed_at": "2026-11-28T21:19:12Z",
-      "seen_in_previous_snapshot": false,
-      "source_class": "github_repo",
-      "source_entity_id": "github-repo:1431945700",
-      "source_id": "github-search:tiny-model",
-      "source_identity": "shettyadithyar76-prog/tinybench@main",
-      "title": "shettyadithyar76-prog/tinybench",
-      "upstream_revision": "e656e7d695ec91e095338cc200312dacfaaf349f"
-    },
-    {
-      "candidate_id": "1dbc1ad395dfe83da71d2eecea6d28b5eaf6473daf55b0d506f690094759c547",
+      "candidate_id": "0b0c7ff3eb44e27a0f87df029a31ecc6e2805cce513223f6d9fd1785a1994413",
       "canonical_url": "https://github.com/Uttamb7/tiny-transformer-lm",
-      "content_fingerprint": "commit:85b86acd7cec45e8f51845e30cadcd27cf7739eb",
+      "content_fingerprint": "commit:e849c78706d13bfd000c98b3d3458801944b4d5e",
       "discovery_route": "github_search:tiny-model",
       "entity_seen_in_previous_snapshot": true,
       "matched_watch_lines": [
         "tiny-model"
       ],
-      "observed_at": "2026-11-28T21:52:12Z",
-      "published_or_pushed_at": "2026-11-28T19:56:29Z",
+      "observed_at": "2026-11-29T21:55:19Z",
+      "published_or_pushed_at": "2026-11-29T18:00:02Z",
       "seen_in_previous_snapshot": false,
       "source_class": "github_repo",
       "source_entity_id": "github-repo:1317887141",
       "source_id": "github-search:tiny-model",
       "source_identity": "Uttamb7/tiny-transformer-lm@master",
       "title": "Uttamb7/tiny-transformer-lm",
-      "upstream_revision": "85b86acd7cec45e8f51845e30cadcd27cf7739eb"
+      "upstream_revision": "e849c78706d13bfd000c98b3d3458801944b4d5e"
     },
     {
-      "candidate_id": "d3c9dc7e305af9a7f7ff8cccdb56a03bad3b7135df64e318ebc7a7c9d6a0d3b6",
-      "canonical_url": "https://github.com/AllomorphLabs/unsupervised-grounding",
-      "content_fingerprint": "commit:4571b741672925a10d30891948835aceabfac359",
+      "candidate_id": "65e46520f0c83782b46dae708ad9b0c02900c28c28bdc8e625b5081f6dac6cec",
+      "canonical_url": "https://github.com/JEFFISYOLO/tinylm-edge",
+      "content_fingerprint": "commit:f795b2cf77b322b441656e16cedb1f8516a32be4",
+      "discovery_route": "github_search:tiny-model",
+      "entity_seen_in_previous_snapshot": false,
+      "matched_watch_lines": [
+        "tiny-model"
+      ],
+      "observed_at": "2026-11-29T21:55:19Z",
+      "published_or_pushed_at": "2026-11-29T17:21:56Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1476875648",
+      "source_id": "github-search:tiny-model",
+      "source_identity": "JEFFISYOLO/tinylm-edge@main",
+      "title": "JEFFISYOLO/tinylm-edge",
+      "upstream_revision": "f795b2cf77b322b441656e16cedb1f8516a32be4"
+    },
+    {
+      "candidate_id": "cfcf3463371a5b24610349ffa9f2a2380d3ef9c205ef0b3b8624d90bfdbfadc4",
+      "canonical_url": "https://github.com/kagioneko/tiny-lm-growth",
+      "content_fingerprint": "commit:484d869caf95b701cd18806e53ec4ed861fad84f",
       "discovery_route": "github_search:tiny-model",
       "entity_seen_in_previous_snapshot": true,
       "matched_watch_lines": [
         "tiny-model"
       ],
-      "observed_at": "2026-11-28T21:52:12Z",
-      "published_or_pushed_at": "2026-11-28T19:55:34Z",
-      "seen_in_previous_snapshot": false,
-      "source_class": "github_repo",
-      "source_entity_id": "github-repo:1466758385",
-      "source_id": "github-search:tiny-model",
-      "source_identity": "AllomorphLabs/unsupervised-grounding@main",
-      "title": "AllomorphLabs/unsupervised-grounding",
-      "upstream_revision": "4571b741672925a10d30891948835aceabfac359"
-    },
-    {
-      "candidate_id": "50aea00fff89b501c656e2252978f3b73102ce3ffa1e0b763618ecbbcdcc338c",
-      "canonical_url": "https://github.com/Endika/vacilon",
-      "content_fingerprint": "commit:30b0184b611017f753b65924b8ad4ec441e89f75",
-      "discovery_route": "github_search:tiny-model",
-      "entity_seen_in_previous_snapshot": false,
-      "matched_watch_lines": [
-        "tiny-model"
-      ],
-      "observed_at": "2026-11-28T21:52:12Z",
-      "published_or_pushed_at": "2026-11-28T18:28:25Z",
-      "seen_in_previous_snapshot": false,
-      "source_class": "github_repo",
-      "source_entity_id": "github-repo:1466454306",
-      "source_id": "github-search:tiny-model",
-      "source_identity": "Endika/vacilon@main",
-      "title": "Endika/vacilon",
-      "upstream_revision": "30b0184b611017f753b65924b8ad4ec441e89f75"
-    },
-    {
-      "candidate_id": "687459578f49efe9a95061bb46231663c066ef904d2fa30b70df44f3412d82ff",
-      "canonical_url": "https://github.com/kagioneko/tiny-lm-growth",
-      "content_fingerprint": "commit:ab1e8083812ee09a2e3ce9430c95e9fc2d4658bc",
-      "discovery_route": "github_search:tiny-model",
-      "entity_seen_in_previous_snapshot": false,
-      "matched_watch_lines": [
-        "tiny-model"
-      ],
-      "observed_at": "2026-11-28T21:52:12Z",
-      "published_or_pushed_at": "2026-11-28T17:44:20Z",
+      "observed_at": "2026-11-29T21:55:19Z",
+      "published_or_pushed_at": "2026-11-29T15:01:59Z",
       "seen_in_previous_snapshot": false,
       "source_class": "github_repo",
       "source_entity_id": "github-repo:1469707109",
       "source_id": "github-search:tiny-model",
       "source_identity": "kagioneko/tiny-lm-growth@main",
       "title": "kagioneko/tiny-lm-growth",
-      "upstream_revision": "ab1e8083812ee09a2e3ce9430c95e9fc2d4658bc"
+      "upstream_revision": "484d869caf95b701cd18806e53ec4ed861fad84f"
     },
     {
-      "candidate_id": "56c5778edfa091f9fd70c1464303d21c52df8ee5403de299ca8f4722b2ee764f",
-      "canonical_url": "https://github.com/KrAzad0/tiny-llm",
-      "content_fingerprint": "commit:e5486b640da018e05e87f3df265334f5c213eac3",
+      "candidate_id": "000435486953d14fdeb1df411e060981784228de01ea9f6d3ce477ef10ea7be8",
+      "canonical_url": "https://github.com/KhushiBaby/TinyHealth-Frontiers",
+      "content_fingerprint": "commit:ef153da8e37d7ca4e81bc5d47244318eb5e13320",
       "discovery_route": "github_search:tiny-model",
       "entity_seen_in_previous_snapshot": false,
       "matched_watch_lines": [
         "tiny-model"
       ],
-      "observed_at": "2026-11-28T21:52:12Z",
-      "published_or_pushed_at": "2026-11-28T17:04:58Z",
+      "observed_at": "2026-11-29T21:55:19Z",
+      "published_or_pushed_at": "2026-11-29T14:52:43Z",
       "seen_in_previous_snapshot": false,
       "source_class": "github_repo",
-      "source_entity_id": "github-repo:1475710209",
+      "source_entity_id": "github-repo:1476690330",
       "source_id": "github-search:tiny-model",
-      "source_identity": "KrAzad0/tiny-llm@main",
-      "title": "KrAzad0/tiny-llm",
-      "upstream_revision": "e5486b640da018e05e87f3df265334f5c213eac3"
+      "source_identity": "KhushiBaby/TinyHealth-Frontiers@main",
+      "title": "KhushiBaby/TinyHealth-Frontiers",
+      "upstream_revision": "ef153da8e37d7ca4e81bc5d47244318eb5e13320"
     },
     {
-      "candidate_id": "0875ff9f1783b00499c261fb8561177e4e48aa4613323fd41cb714d9ec9e231e",
-      "canonical_url": "https://github.com/felladrin/gguf-trainer",
-      "content_fingerprint": "commit:71c95ff2064d3e797452349dbd1d1391aef0085f",
+      "candidate_id": "cef4adc6dcee9c64b110963b1bc24daa7387c8cee335c0237e9b51988c12f6a7",
+      "canonical_url": "https://github.com/AllomorphLabs/unsupervised-grounding",
+      "content_fingerprint": "commit:e7f2be6555009cf1d9cdff825b16689bdf53d71d",
+      "discovery_route": "github_search:tiny-model",
+      "entity_seen_in_previous_snapshot": true,
+      "matched_watch_lines": [
+        "tiny-model"
+      ],
+      "observed_at": "2026-11-29T21:55:19Z",
+      "published_or_pushed_at": "2026-11-29T21:05:27Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1466758385",
+      "source_id": "github-search:tiny-model",
+      "source_identity": "AllomorphLabs/unsupervised-grounding@main",
+      "title": "AllomorphLabs/unsupervised-grounding",
+      "upstream_revision": "e7f2be6555009cf1d9cdff825b16689bdf53d71d"
+    },
+    {
+      "candidate_id": "92d1c256e1f72cb4ad11706516ddb7ab0d447ad5fc390a1ece9155350ddd7452",
+      "canonical_url": "https://github.com/okyanus-11/PebbleLM",
+      "content_fingerprint": "commit:9592062a7ed02e17d9ad9065d8778f902180d825",
       "discovery_route": "github_search:tiny-model",
       "entity_seen_in_previous_snapshot": false,
       "matched_watch_lines": [
         "tiny-model"
       ],
-      "observed_at": "2026-11-28T21:52:12Z",
-      "published_or_pushed_at": "2026-11-28T16:36:45Z",
+      "observed_at": "2026-11-29T21:55:19Z",
+      "published_or_pushed_at": "2026-11-29T13:26:44Z",
       "seen_in_previous_snapshot": false,
       "source_class": "github_repo",
-      "source_entity_id": "github-repo:1305860497",
+      "source_entity_id": "github-repo:1475480773",
       "source_id": "github-search:tiny-model",
-      "source_identity": "felladrin/gguf-trainer@main",
-      "title": "felladrin/gguf-trainer",
-      "upstream_revision": "71c95ff2064d3e797452349dbd1d1391aef0085f"
+      "source_identity": "okyanus-11/PebbleLM@main",
+      "title": "okyanus-11/PebbleLM",
+      "upstream_revision": "9592062a7ed02e17d9ad9065d8778f902180d825"
     },
     {
-      "candidate_id": "dff739c3956b86745f86ddea2f19e3ae27d127b2b1e9cfaf2c9f4eeb110d2590",
-      "canonical_url": "https://github.com/marfrit/arcint",
-      "content_fingerprint": "commit:2053463be6667a6ab24aadc75447570649ff7f57",
+      "candidate_id": "37119f8ad68e16ec712e39e3b0a97c714c51942289b0025ad250fb20c9f336c8",
+      "canonical_url": "https://github.com/Roboproworld/tiny-gpt-from-scratch",
+      "content_fingerprint": "commit:15c34a43e11b2c5e28d44f4fe470d20d559a7481",
+      "discovery_route": "github_search:tiny-model",
+      "entity_seen_in_previous_snapshot": false,
+      "matched_watch_lines": [
+        "tiny-model"
+      ],
+      "observed_at": "2026-11-29T21:55:19Z",
+      "published_or_pushed_at": "2026-11-29T11:54:51Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1366204341",
+      "source_id": "github-search:tiny-model",
+      "source_identity": "Roboproworld/tiny-gpt-from-scratch@main",
+      "title": "Roboproworld/tiny-gpt-from-scratch",
+      "upstream_revision": "15c34a43e11b2c5e28d44f4fe470d20d559a7481"
+    },
+    {
+      "candidate_id": "0c2ff41fa2ab75f39d7de4faba196b2e200e940664199cef1334a96c87925a1c",
+      "canonical_url": "https://github.com/maulik-sharma/MLA_on_GPT2",
+      "content_fingerprint": "commit:60e1748e5f7507403e8515da1147499934054042",
+      "discovery_route": "github_search:tiny-model",
+      "entity_seen_in_previous_snapshot": false,
+      "matched_watch_lines": [
+        "tiny-model"
+      ],
+      "observed_at": "2026-11-29T21:55:19Z",
+      "published_or_pushed_at": "2026-11-29T11:51:11Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1464407520",
+      "source_id": "github-search:tiny-model",
+      "source_identity": "maulik-sharma/MLA_on_GPT2@main",
+      "title": "maulik-sharma/MLA_on_GPT2",
+      "upstream_revision": "60e1748e5f7507403e8515da1147499934054042"
+    },
+    {
+      "candidate_id": "96a81afd0e0dffa6daf80cd96753c50c6dd76866f3ce9e37efed33feca13ffa8",
+      "canonical_url": "https://github.com/forera-ai/cachalot",
+      "content_fingerprint": "commit:d51ed4468ffa05216e12dc01b1fc283940e55dcc",
       "discovery_route": "github_search:moe-cache",
       "entity_seen_in_previous_snapshot": false,
       "matched_watch_lines": [
         "parameter-storage",
         "sparse-execution"
       ],
-      "observed_at": "2026-11-28T21:52:12Z",
-      "published_or_pushed_at": "2026-11-28T12:25:43Z",
+      "observed_at": "2026-11-29T21:55:19Z",
+      "published_or_pushed_at": "2026-11-29T18:57:02Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1370561698",
+      "source_id": "github-search:moe-cache",
+      "source_identity": "forera-ai/cachalot@main",
+      "title": "forera-ai/cachalot",
+      "upstream_revision": "d51ed4468ffa05216e12dc01b1fc283940e55dcc"
+    },
+    {
+      "candidate_id": "dd3769c5535115ba0ca9bc7121db2543f837990121c9de17152a8f5b88c281e7",
+      "canonical_url": "https://github.com/marfrit/arcint",
+      "content_fingerprint": "commit:9474ba0b85819bdf6ec6c3f1c609cda4b06cb959",
+      "discovery_route": "github_search:moe-cache",
+      "entity_seen_in_previous_snapshot": true,
+      "matched_watch_lines": [
+        "parameter-storage",
+        "sparse-execution"
+      ],
+      "observed_at": "2026-11-29T21:55:19Z",
+      "published_or_pushed_at": "2026-11-29T19:39:02Z",
       "seen_in_previous_snapshot": false,
       "source_class": "github_repo",
       "source_entity_id": "github-repo:1350413310",
       "source_id": "github-search:moe-cache",
       "source_identity": "marfrit/arcint@main",
       "title": "marfrit/arcint",
-      "upstream_revision": "2053463be6667a6ab24aadc75447570649ff7f57"
+      "upstream_revision": "9474ba0b85819bdf6ec6c3f1c609cda4b06cb959"
+    },
+    {
+      "candidate_id": "8bbc86a7de5e2fb087d35f7675821f278d5325ed4efa7f883302cf77bad865de",
+      "canonical_url": "https://github.com/Falak-Parmar/MoE-inference-study",
+      "content_fingerprint": "commit:c33619b2155af7e7493f3848937c2f205281b8f6",
+      "discovery_route": "github_search:moe-cache",
+      "entity_seen_in_previous_snapshot": false,
+      "matched_watch_lines": [
+        "parameter-storage",
+        "sparse-execution"
+      ],
+      "observed_at": "2026-11-29T21:55:19Z",
+      "published_or_pushed_at": "2026-11-29T06:00:25Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1390647011",
+      "source_id": "github-search:moe-cache",
+      "source_identity": "Falak-Parmar/MoE-inference-study@main",
+      "title": "Falak-Parmar/MoE-inference-study",
+      "upstream_revision": "c33619b2155af7e7493f3848937c2f205281b8f6"
     }
   ],
-  "collector_revision": "54309c718ec8365d6ecef317e06e78af5c2688c7",
-  "generated_at": "2026-11-28T21:52:12Z",
+  "collector_revision": "8219ebce8b457b57ce6a6854cde72e519993d3e7",
+  "generated_at": "2026-11-29T21:55:19Z",
   "prior_schema_version": "needle-watch-receipt-v0.2",
-  "run_id": "46193741417-attempt-1",
+  "run_id": "46314798273-attempt-1",
   "schema_version": "needle-watch-receipt-v0.2",
   "source_health": [
     {
-      "checked_at": "2026-11-28T21:52:12Z",
-      "cursor_or_watermark": "2026-11-27T21:52:12Z",
+      "checked_at": "2026-11-29T21:55:19Z",
+      "cursor_or_watermark": "2026-11-28T21:55:19Z",
       "error_class": "ResultTruncated",
       "incomplete_results": false,
       "records_seen": 10,
       "returned_count": 10,
       "source_id": "github-search:tiny-model",
       "status": "partial",
-      "total_count": 19,
+      "total_count": 15,
       "truncated": true
     },
     {
-      "checked_at": "2026-11-28T21:52:12Z",
-      "cursor_or_watermark": "2026-11-27T21:52:12Z",
+      "checked_at": "2026-11-29T21:55:19Z",
+      "cursor_or_watermark": "2026-11-28T21:55:19Z",
       "error_class": null,
       "incomplete_results": false,
       "records_seen": 0,
@@ -242,8 +282,8 @@
       "truncated": false
     },
     {
-      "checked_at": "2026-11-28T21:52:12Z",
-      "cursor_or_watermark": "2026-11-27T21:52:12Z",
+      "checked_at": "2026-11-29T21:55:19Z",
+      "cursor_or_watermark": "2026-11-28T21:55:19Z",
       "error_class": null,
       "incomplete_results": false,
       "records_seen": 0,
@@ -254,8 +294,8 @@
       "truncated": false
     },
     {
-      "checked_at": "2026-11-28T21:52:12Z",
-      "cursor_or_watermark": "2026-11-27T21:52:12Z",
+      "checked_at": "2026-11-29T21:55:19Z",
+      "cursor_or_watermark": "2026-11-28T21:55:19Z",
       "error_class": null,
       "incomplete_results": false,
       "records_seen": 0,
@@ -266,18 +306,18 @@
       "truncated": false
     },
     {
-      "checked_at": "2026-11-28T21:52:12Z",
-      "cursor_or_watermark": "2026-11-27T21:52:12Z",
+      "checked_at": "2026-11-29T21:55:19Z",
+      "cursor_or_watermark": "2026-11-28T21:55:19Z",
       "error_class": null,
       "incomplete_results": false,
-      "records_seen": 1,
-      "returned_count": 1,
+      "records_seen": 3,
+      "returned_count": 3,
       "source_id": "github-search:moe-cache",
       "status": "ok",
-      "total_count": 1,
+      "total_count": 3,
       "truncated": false
     }
   ],
-  "window_end": "2026-11-28T21:52:12Z",
-  "window_start": "2026-11-27T21:52:12Z"
+  "window_end": "2026-11-29T21:55:19Z",
+  "window_start": "2026-11-28T21:55:19Z"
 }
