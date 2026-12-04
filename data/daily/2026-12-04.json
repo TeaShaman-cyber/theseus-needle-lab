@@ -1,0 +1,343 @@
+{
+  "candidates": [
+    {
+      "candidate_id": "6358fefad05592a0d60f39e5180b6a9704c560d0675dd07f5e1c31b46f6d2993",
+      "canonical_url": "https://github.com/kaisarnajar/tiny-gpt",
+      "content_fingerprint": "commit:642ebf5228a7ba83e5447d36fb8e119f170bb090",
+      "discovery_route": "github_search:tiny-model",
+      "entity_seen_in_previous_snapshot": true,
+      "matched_watch_lines": [
+        "tiny-model"
+      ],
+      "observed_at": "2026-12-04T22:09:19Z",
+      "published_or_pushed_at": "2026-12-04T22:04:52Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1467150537",
+      "source_id": "github-search:tiny-model",
+      "source_identity": "kaisarnajar/tiny-gpt@master",
+      "title": "kaisarnajar/tiny-gpt",
+      "upstream_revision": "642ebf5228a7ba83e5447d36fb8e119f170bb090"
+    },
+    {
+      "candidate_id": "836cf94794ed24e49ff1728d1cb93617f07281e92d88d99f600222095b7b57f9",
+      "canonical_url": "https://github.com/mohammadazam7/tiny-llm",
+      "content_fingerprint": "commit:316c02e79f19e5de7b20383b712be934603baf90",
+      "discovery_route": "github_search:tiny-model",
+      "entity_seen_in_previous_snapshot": false,
+      "matched_watch_lines": [
+        "tiny-model"
+      ],
+      "observed_at": "2026-12-04T22:09:19Z",
+      "published_or_pushed_at": "2026-12-04T21:21:21Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1427904753",
+      "source_id": "github-search:tiny-model",
+      "source_identity": "mohammadazam7/tiny-llm@main",
+      "title": "mohammadazam7/tiny-llm",
+      "upstream_revision": "316c02e79f19e5de7b20383b712be934603baf90"
+    },
+    {
+      "candidate_id": "2afdc126dffd6dc63454b0423139fbb6e6d40bd7612e0ba2c2cb4ea831827541",
+      "canonical_url": "https://github.com/felladrin/gguf-trainer",
+      "content_fingerprint": "commit:bc8e93427e73107e03ad173ea4764ffb2e963416",
+      "discovery_route": "github_search:tiny-model",
+      "entity_seen_in_previous_snapshot": false,
+      "matched_watch_lines": [
+        "tiny-model"
+      ],
+      "observed_at": "2026-12-04T22:09:19Z",
+      "published_or_pushed_at": "2026-12-04T20:42:35Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1305860497",
+      "source_id": "github-search:tiny-model",
+      "source_identity": "felladrin/gguf-trainer@main",
+      "title": "felladrin/gguf-trainer",
+      "upstream_revision": "bc8e93427e73107e03ad173ea4764ffb2e963416"
+    },
+    {
+      "candidate_id": "eecaf9a0a0b28a2d38b6849feafa178c931f246be073e2db1bb4ba4ea0796945",
+      "canonical_url": "https://github.com/tiancaiamao/tinyactor",
+      "content_fingerprint": "commit:b51ffd28ca6f769c7138f50084d1cb1b43dce0ed",
+      "discovery_route": "github_search:tiny-model",
+      "entity_seen_in_previous_snapshot": true,
+      "matched_watch_lines": [
+        "tiny-model"
+      ],
+      "observed_at": "2026-12-04T22:09:19Z",
+      "published_or_pushed_at": "2026-12-04T19:38:18Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1275811025",
+      "source_id": "github-search:tiny-model",
+      "source_identity": "tiancaiamao/tinyactor@main",
+      "title": "tiancaiamao/tinyactor",
+      "upstream_revision": "b51ffd28ca6f769c7138f50084d1cb1b43dce0ed"
+    },
+    {
+      "candidate_id": "57f40da6c5c710d24f67c319b63799805088f49359860ce0be9f8dceb1c971fb",
+      "canonical_url": "https://github.com/Muzna-farooq/neural-language-modeling-tinystories",
+      "content_fingerprint": "commit:58d970d5a81c73c050a20f4a9096af0d078a993d",
+      "discovery_route": "github_search:tiny-model",
+      "entity_seen_in_previous_snapshot": false,
+      "matched_watch_lines": [
+        "tiny-model"
+      ],
+      "observed_at": "2026-12-04T22:09:19Z",
+      "published_or_pushed_at": "2026-12-04T19:25:26Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1483908849",
+      "source_id": "github-search:tiny-model",
+      "source_identity": "Muzna-farooq/neural-language-modeling-tinystories@main",
+      "title": "Muzna-farooq/neural-language-modeling-tinystories",
+      "upstream_revision": "58d970d5a81c73c050a20f4a9096af0d078a993d"
+    },
+    {
+      "candidate_id": "45f0269732f9519a998c8741b34e1aa3290ea8371329caa16e76358a19216035",
+      "canonical_url": "https://github.com/ambujone/frugl",
+      "content_fingerprint": "commit:eadc8bd06369b7a679124588f1d95017033b351a",
+      "discovery_route": "github_search:tiny-model",
+      "entity_seen_in_previous_snapshot": false,
+      "matched_watch_lines": [
+        "tiny-model"
+      ],
+      "observed_at": "2026-12-04T22:09:19Z",
+      "published_or_pushed_at": "2026-12-04T17:53:39Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1483011569",
+      "source_id": "github-search:tiny-model",
+      "source_identity": "ambujone/frugl@main",
+      "title": "ambujone/frugl",
+      "upstream_revision": "eadc8bd06369b7a679124588f1d95017033b351a"
+    },
+    {
+      "candidate_id": "67231fa9a3ba8be40e1b95004c745b7885a1fd063278ef21dcb8cecc4a5fb3e1",
+      "canonical_url": "https://github.com/mrjohncoder/tiny-gpt-from-scratch",
+      "content_fingerprint": "commit:c24f522fa9f62c8efd8b713c4fd372237441c637",
+      "discovery_route": "github_search:tiny-model",
+      "entity_seen_in_previous_snapshot": false,
+      "matched_watch_lines": [
+        "tiny-model"
+      ],
+      "observed_at": "2026-12-04T22:09:19Z",
+      "published_or_pushed_at": "2026-12-04T16:17:46Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1479590347",
+      "source_id": "github-search:tiny-model",
+      "source_identity": "mrjohncoder/tiny-gpt-from-scratch@main",
+      "title": "mrjohncoder/tiny-gpt-from-scratch",
+      "upstream_revision": "c24f522fa9f62c8efd8b713c4fd372237441c637"
+    },
+    {
+      "candidate_id": "170ef5a5075013a72538e86f783e9710132a79e79634c92f1923b7ae6819ea02",
+      "canonical_url": "https://github.com/sandner-art/doubler",
+      "content_fingerprint": "commit:59e748167e934d4284d98a0f5b89246f25b3eb37",
+      "discovery_route": "github_search:tiny-model",
+      "entity_seen_in_previous_snapshot": false,
+      "matched_watch_lines": [
+        "tiny-model"
+      ],
+      "observed_at": "2026-12-04T22:09:19Z",
+      "published_or_pushed_at": "2026-12-04T21:57:18Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1482436594",
+      "source_id": "github-search:tiny-model",
+      "source_identity": "sandner-art/doubler@main",
+      "title": "sandner-art/doubler",
+      "upstream_revision": "59e748167e934d4284d98a0f5b89246f25b3eb37"
+    },
+    {
+      "candidate_id": "1347c8a0994aaaa3781cd448b28c4226fb14ed7c7c5bf2313aef4f15cd95448c",
+      "canonical_url": "https://github.com/Jaya325/telugu-tiny-voca",
+      "content_fingerprint": "commit:6faccae36ffa34b6ecb91a0b39d5798120000e7f",
+      "discovery_route": "github_search:tiny-model",
+      "entity_seen_in_previous_snapshot": false,
+      "matched_watch_lines": [
+        "tiny-model"
+      ],
+      "observed_at": "2026-12-04T22:09:19Z",
+      "published_or_pushed_at": "2026-12-04T14:46:17Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1482453480",
+      "source_id": "github-search:tiny-model",
+      "source_identity": "Jaya325/telugu-tiny-voca@main",
+      "title": "Jaya325/telugu-tiny-voca",
+      "upstream_revision": "6faccae36ffa34b6ecb91a0b39d5798120000e7f"
+    },
+    {
+      "candidate_id": "7daf047f33dd3da399eafbdc779295855dacde2b8034f68d73dcc1e215ec33d8",
+      "canonical_url": "https://github.com/hexhowells/tinyLLM",
+      "content_fingerprint": "commit:9447a97fca12a4e61f57f646bf5bf5456cc5ea98",
+      "discovery_route": "github_search:tiny-model",
+      "entity_seen_in_previous_snapshot": false,
+      "matched_watch_lines": [
+        "tiny-model"
+      ],
+      "observed_at": "2026-12-04T22:09:19Z",
+      "published_or_pushed_at": "2026-12-04T14:15:31Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1336186858",
+      "source_id": "github-search:tiny-model",
+      "source_identity": "hexhowells/tinyLLM@main",
+      "title": "hexhowells/tinyLLM",
+      "upstream_revision": "9447a97fca12a4e61f57f646bf5bf5456cc5ea98"
+    },
+    {
+      "candidate_id": "fa007c19230b171ac918b79007fba6b3cca28419258b5fe3b0898d8701070eec",
+      "canonical_url": "https://github.com/randomdevtom/quarry",
+      "content_fingerprint": "commit:a1d719d6b8eaf9299e764ab4535332e4db6568c3",
+      "discovery_route": "github_search:moe-cache",
+      "entity_seen_in_previous_snapshot": true,
+      "matched_watch_lines": [
+        "parameter-storage",
+        "sparse-execution"
+      ],
+      "observed_at": "2026-12-04T22:09:19Z",
+      "published_or_pushed_at": "2026-12-04T19:40:37Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1466883787",
+      "source_id": "github-search:moe-cache",
+      "source_identity": "randomdevtom/quarry@main",
+      "title": "randomdevtom/quarry",
+      "upstream_revision": "a1d719d6b8eaf9299e764ab4535332e4db6568c3"
+    },
+    {
+      "candidate_id": "16009404c810c52b871f23f85356262d8bba79a4ebba670ef427dc2ef8bd5a3f",
+      "canonical_url": "https://github.com/Eric-Lautanen/qw4",
+      "content_fingerprint": "commit:60e75fcdcdc76ea079e11e2aed76fb471ef42327",
+      "discovery_route": "github_search:moe-cache",
+      "entity_seen_in_previous_snapshot": false,
+      "matched_watch_lines": [
+        "parameter-storage",
+        "sparse-execution"
+      ],
+      "observed_at": "2026-12-04T22:09:19Z",
+      "published_or_pushed_at": "2026-12-04T15:24:00Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1483068876",
+      "source_id": "github-search:moe-cache",
+      "source_identity": "Eric-Lautanen/qw4@main",
+      "title": "Eric-Lautanen/qw4",
+      "upstream_revision": "60e75fcdcdc76ea079e11e2aed76fb471ef42327"
+    },
+    {
+      "candidate_id": "958b1a35c90f89b57563df43358e2148251e810c4d6579cc0c4641d5e13ec59f",
+      "canonical_url": "https://github.com/yairpatch/flyweight",
+      "content_fingerprint": "commit:340530d5cfea167e8e240a2a7355cf86d985116b",
+      "discovery_route": "github_search:moe-cache",
+      "entity_seen_in_previous_snapshot": false,
+      "matched_watch_lines": [
+        "parameter-storage",
+        "sparse-execution"
+      ],
+      "observed_at": "2026-12-04T22:09:19Z",
+      "published_or_pushed_at": "2026-12-04T14:07:06Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1304040894",
+      "source_id": "github-search:moe-cache",
+      "source_identity": "yairpatch/flyweight@main",
+      "title": "yairpatch/flyweight",
+      "upstream_revision": "340530d5cfea167e8e240a2a7355cf86d985116b"
+    },
+    {
+      "candidate_id": "7f0b5426b843a64d4e933c4681445907e347be5bc01f97129f8b11768c95f8f0",
+      "canonical_url": "https://github.com/Falak-Parmar/MoE-inference-study",
+      "content_fingerprint": "commit:013ea36b1087127fe7740a675c3f8a627e7e59c5",
+      "discovery_route": "github_search:moe-cache",
+      "entity_seen_in_previous_snapshot": true,
+      "matched_watch_lines": [
+        "parameter-storage",
+        "sparse-execution"
+      ],
+      "observed_at": "2026-12-04T22:09:19Z",
+      "published_or_pushed_at": "2026-12-04T05:20:21Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1390647011",
+      "source_id": "github-search:moe-cache",
+      "source_identity": "Falak-Parmar/MoE-inference-study@main",
+      "title": "Falak-Parmar/MoE-inference-study",
+      "upstream_revision": "013ea36b1087127fe7740a675c3f8a627e7e59c5"
+    }
+  ],
+  "collector_revision": "db0ca2d6aff24cf5a37ded018972b0dce2241e7c",
+  "generated_at": "2026-12-04T22:09:19Z",
+  "prior_schema_version": "needle-watch-receipt-v0.2",
+  "run_id": "47435420400-attempt-1",
+  "schema_version": "needle-watch-receipt-v0.2",
+  "source_health": [
+    {
+      "checked_at": "2026-12-04T22:09:19Z",
+      "cursor_or_watermark": "2026-12-03T22:09:19Z",
+      "error_class": "ResultTruncated",
+      "incomplete_results": false,
+      "records_seen": 10,
+      "returned_count": 10,
+      "source_id": "github-search:tiny-model",
+      "status": "partial",
+      "total_count": 19,
+      "truncated": true
+    },
+    {
+      "checked_at": "2026-12-04T22:09:19Z",
+      "cursor_or_watermark": "2026-12-03T22:09:19Z",
+      "error_class": null,
+      "incomplete_results": false,
+      "records_seen": 0,
+      "returned_count": 0,
+      "source_id": "github-search:helper-model",
+      "status": "ok",
+      "total_count": 0,
+      "truncated": false
+    },
+    {
+      "checked_at": "2026-12-04T22:09:19Z",
+      "cursor_or_watermark": "2026-12-03T22:09:19Z",
+      "error_class": null,
+      "incomplete_results": false,
+      "records_seen": 0,
+      "returned_count": 0,
+      "source_id": "github-search:low-memory-training",
+      "status": "ok",
+      "total_count": 0,
+      "truncated": false
+    },
+    {
+      "checked_at": "2026-12-04T22:09:19Z",
+      "cursor_or_watermark": "2026-12-03T22:09:19Z",
+      "error_class": null,
+      "incomplete_results": false,
+      "records_seen": 0,
+      "returned_count": 0,
+      "source_id": "github-search:parameter-offload",
+      "status": "ok",
+      "total_count": 0,
+      "truncated": false
+    },
+    {
+      "checked_at": "2026-12-04T22:09:19Z",
+      "cursor_or_watermark": "2026-12-03T22:09:19Z",
+      "error_class": null,
+      "incomplete_results": false,
+      "records_seen": 4,
+      "returned_count": 4,
+      "source_id": "github-search:moe-cache",
+      "status": "ok",
+      "total_count": 4,
+      "truncated": false
+    }
+  ],
+  "window_end": "2026-12-04T22:09:19Z",
+  "window_start": "2026-12-03T22:09:19Z"
+}
