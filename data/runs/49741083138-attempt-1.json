@@ -1,0 +1,283 @@
+{
+  "candidates": [
+    {
+      "candidate_id": "51f22ed5bec6d8d4ccec5afa62125ee15dfcba22270e32252d274f3747de8ca1",
+      "canonical_url": "https://github.com/tiancaiamao/tinyactor",
+      "content_fingerprint": "commit:345c41a3aac9059cea65ad96476aa5baf2d8ca22",
+      "discovery_route": "github_search:tiny-model",
+      "entity_seen_in_previous_snapshot": false,
+      "matched_watch_lines": [
+        "tiny-model"
+      ],
+      "observed_at": "2026-12-16T07:09:19Z",
+      "published_or_pushed_at": "2026-12-16T06:59:06Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1275811025",
+      "source_id": "github-search:tiny-model",
+      "source_identity": "tiancaiamao/tinyactor@main",
+      "title": "tiancaiamao/tinyactor",
+      "upstream_revision": "345c41a3aac9059cea65ad96476aa5baf2d8ca22"
+    },
+    {
+      "candidate_id": "ac50cb247b85f8e644c41557a1916a1ccd75b85bcdfb3aaa40d1d52a60ed4612",
+      "canonical_url": "https://github.com/kaisarnajar/tiny-gpt",
+      "content_fingerprint": "commit:e1261f7aa7274c73a73f32b081509ffde9f1b83d",
+      "discovery_route": "github_search:tiny-model",
+      "entity_seen_in_previous_snapshot": false,
+      "matched_watch_lines": [
+        "tiny-model"
+      ],
+      "observed_at": "2026-12-16T07:09:19Z",
+      "published_or_pushed_at": "2026-12-16T06:30:49Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1467150537",
+      "source_id": "github-search:tiny-model",
+      "source_identity": "kaisarnajar/tiny-gpt@master",
+      "title": "kaisarnajar/tiny-gpt",
+      "upstream_revision": "e1261f7aa7274c73a73f32b081509ffde9f1b83d"
+    },
+    {
+      "candidate_id": "aaa545735b359027a04fe6b93ba7b79c9f2b84ccb20013930382b3680206099a",
+      "canonical_url": "https://github.com/saikatsunilganguly-cpu/robodad-dad-facts",
+      "content_fingerprint": "commit:df37dadcf54f734b9061f508482ad4607ff24fd3",
+      "discovery_route": "github_search:tiny-model",
+      "entity_seen_in_previous_snapshot": false,
+      "matched_watch_lines": [
+        "tiny-model"
+      ],
+      "observed_at": "2026-12-16T07:09:19Z",
+      "published_or_pushed_at": "2026-12-16T04:04:29Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1495909878",
+      "source_id": "github-search:tiny-model",
+      "source_identity": "saikatsunilganguly-cpu/robodad-dad-facts@main",
+      "title": "saikatsunilganguly-cpu/robodad-dad-facts",
+      "upstream_revision": "df37dadcf54f734b9061f508482ad4607ff24fd3"
+    },
+    {
+      "candidate_id": "cc0ae722ea48e2b2acfe4b185fa4e7a89b984711899d6e02eb8cbf0ee445a423",
+      "canonical_url": "https://github.com/AhmedIkram05/tinylm-lab",
+      "content_fingerprint": "commit:a9d8371e8b109f4b4e2d38d24588178abe69b96e",
+      "discovery_route": "github_search:tiny-model",
+      "entity_seen_in_previous_snapshot": false,
+      "matched_watch_lines": [
+        "tiny-model"
+      ],
+      "observed_at": "2026-12-16T07:09:19Z",
+      "published_or_pushed_at": "2026-12-16T02:47:23Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1401961706",
+      "source_id": "github-search:tiny-model",
+      "source_identity": "AhmedIkram05/tinylm-lab@main",
+      "title": "AhmedIkram05/tinylm-lab",
+      "upstream_revision": "a9d8371e8b109f4b4e2d38d24588178abe69b96e"
+    },
+    {
+      "candidate_id": "7ba8d6d34059ef2fe29b6dfe838ee6d2f0a812b092b6dc5b5217e25e6e623138",
+      "canonical_url": "https://github.com/ziyiyang2000/speclens",
+      "content_fingerprint": "commit:284fe0e1e6db536667612b5f00710d5869a35966",
+      "discovery_route": "github_search:tiny-model",
+      "entity_seen_in_previous_snapshot": false,
+      "matched_watch_lines": [
+        "tiny-model"
+      ],
+      "observed_at": "2026-12-16T07:09:19Z",
+      "published_or_pushed_at": "2026-12-16T02:07:23Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1494163694",
+      "source_id": "github-search:tiny-model",
+      "source_identity": "ziyiyang2000/speclens@main",
+      "title": "ziyiyang2000/speclens",
+      "upstream_revision": "284fe0e1e6db536667612b5f00710d5869a35966"
+    },
+    {
+      "candidate_id": "f5b3066000c81904663eab06f6a8f5818f65451462cd58e60def34e7e40675c1",
+      "canonical_url": "https://github.com/ryansoq/nami-lm",
+      "content_fingerprint": "commit:53c6b4aa92bc703d3a5a33fe2ebe98119e8aebef",
+      "discovery_route": "github_search:tiny-model",
+      "entity_seen_in_previous_snapshot": true,
+      "matched_watch_lines": [
+        "tiny-model"
+      ],
+      "observed_at": "2026-12-16T07:09:19Z",
+      "published_or_pushed_at": "2026-12-16T01:35:20Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1224186393",
+      "source_id": "github-search:tiny-model",
+      "source_identity": "ryansoq/nami-lm@main",
+      "title": "ryansoq/nami-lm",
+      "upstream_revision": "53c6b4aa92bc703d3a5a33fe2ebe98119e8aebef"
+    },
+    {
+      "candidate_id": "d294df6600dc6a812cd3d67dca7e3e46fa47743fdf1857e5e4a9f3a77ee19c44",
+      "canonical_url": "https://github.com/claysauruswrecks/tinylab",
+      "content_fingerprint": "commit:473edfc5842103ae3be13f1ed548f49b4ba4cc4c",
+      "discovery_route": "github_search:tiny-model",
+      "entity_seen_in_previous_snapshot": false,
+      "matched_watch_lines": [
+        "tiny-model"
+      ],
+      "observed_at": "2026-12-16T07:09:19Z",
+      "published_or_pushed_at": "2026-12-15T22:57:34Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1374212982",
+      "source_id": "github-search:tiny-model",
+      "source_identity": "claysauruswrecks/tinylab@master",
+      "title": "claysauruswrecks/tinylab",
+      "upstream_revision": "473edfc5842103ae3be13f1ed548f49b4ba4cc4c"
+    },
+    {
+      "candidate_id": "12e7abf389aa2db2565e86588fd66a299c860898beadbce45d539f1f4e3bd41d",
+      "canonical_url": "https://github.com/dkaraush/tinylid",
+      "content_fingerprint": "commit:6bdf9bba1dd010e9a92527b9240c331d1da194b7",
+      "discovery_route": "github_search:tiny-model",
+      "entity_seen_in_previous_snapshot": false,
+      "matched_watch_lines": [
+        "tiny-model"
+      ],
+      "observed_at": "2026-12-16T07:09:19Z",
+      "published_or_pushed_at": "2026-12-15T20:50:33Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1437986362",
+      "source_id": "github-search:tiny-model",
+      "source_identity": "dkaraush/tinylid@main",
+      "title": "dkaraush/tinylid",
+      "upstream_revision": "6bdf9bba1dd010e9a92527b9240c331d1da194b7"
+    },
+    {
+      "candidate_id": "9e15ec8bbcb83c3bcba230e35fa53abf226ca3223510ea13a33e378e2684c953",
+      "canonical_url": "https://github.com/AlfredoZC/tinyLlm",
+      "content_fingerprint": "commit:c8a18bb86e2d86a8f00b56a2d1d79e72122a2c2b",
+      "discovery_route": "github_search:tiny-model",
+      "entity_seen_in_previous_snapshot": false,
+      "matched_watch_lines": [
+        "tiny-model"
+      ],
+      "observed_at": "2026-12-16T07:09:19Z",
+      "published_or_pushed_at": "2026-12-16T00:55:55Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1496858700",
+      "source_id": "github-search:tiny-model",
+      "source_identity": "AlfredoZC/tinyLlm@master",
+      "title": "AlfredoZC/tinyLlm",
+      "upstream_revision": "c8a18bb86e2d86a8f00b56a2d1d79e72122a2c2b"
+    },
+    {
+      "candidate_id": "91db9fdd1b6851ae6484282e169af7dfbeb4ff0436164fee303d1a7a359e9e54",
+      "canonical_url": "https://github.com/K3N0SU/tinylm",
+      "content_fingerprint": "commit:c52bf220ddf243718ff8b7e1ed49151665482296",
+      "discovery_route": "github_search:tiny-model",
+      "entity_seen_in_previous_snapshot": true,
+      "matched_watch_lines": [
+        "tiny-model"
+      ],
+      "observed_at": "2026-12-16T07:09:19Z",
+      "published_or_pushed_at": "2026-12-15T16:12:31Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1497094684",
+      "source_id": "github-search:tiny-model",
+      "source_identity": "K3N0SU/tinylm@main",
+      "title": "K3N0SU/tinylm",
+      "upstream_revision": "c52bf220ddf243718ff8b7e1ed49151665482296"
+    },
+    {
+      "candidate_id": "2eb4953618e87956d39ce1dc6124289c37c323057ae42ee664f050b9b045f37a",
+      "canonical_url": "https://github.com/Bjlly123/cass-inference",
+      "content_fingerprint": "commit:06023f98ac871232b1c5ae0d510f698ba2b33c75",
+      "discovery_route": "github_search:moe-cache",
+      "entity_seen_in_previous_snapshot": true,
+      "matched_watch_lines": [
+        "parameter-storage",
+        "sparse-execution"
+      ],
+      "observed_at": "2026-12-16T07:09:19Z",
+      "published_or_pushed_at": "2026-12-15T23:46:44Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1495412305",
+      "source_id": "github-search:moe-cache",
+      "source_identity": "Bjlly123/cass-inference@main",
+      "title": "Bjlly123/cass-inference",
+      "upstream_revision": "06023f98ac871232b1c5ae0d510f698ba2b33c75"
+    }
+  ],
+  "collector_revision": "20590b9294f8f3c094230884cd2f5b6dd6c310c8",
+  "generated_at": "2026-12-16T07:09:19Z",
+  "prior_schema_version": "needle-watch-receipt-v0.2",
+  "run_id": "49741083138-attempt-1",
+  "schema_version": "needle-watch-receipt-v0.2",
+  "source_health": [
+    {
+      "checked_at": "2026-12-16T07:09:19Z",
+      "cursor_or_watermark": "2026-12-15T07:09:19Z",
+      "error_class": "ResultTruncated",
+      "incomplete_results": false,
+      "records_seen": 10,
+      "returned_count": 10,
+      "source_id": "github-search:tiny-model",
+      "status": "partial",
+      "total_count": 20,
+      "truncated": true
+    },
+    {
+      "checked_at": "2026-12-16T07:09:19Z",
+      "cursor_or_watermark": "2026-12-15T07:09:19Z",
+      "error_class": null,
+      "incomplete_results": false,
+      "records_seen": 0,
+      "returned_count": 0,
+      "source_id": "github-search:helper-model",
+      "status": "ok",
+      "total_count": 0,
+      "truncated": false
+    },
+    {
+      "checked_at": "2026-12-16T07:09:19Z",
+      "cursor_or_watermark": "2026-12-15T07:09:19Z",
+      "error_class": null,
+      "incomplete_results": false,
+      "records_seen": 0,
+      "returned_count": 0,
+      "source_id": "github-search:low-memory-training",
+      "status": "ok",
+      "total_count": 0,
+      "truncated": false
+    },
+    {
+      "checked_at": "2026-12-16T07:09:19Z",
+      "cursor_or_watermark": "2026-12-15T07:09:19Z",
+      "error_class": null,
+      "incomplete_results": false,
+      "records_seen": 0,
+      "returned_count": 0,
+      "source_id": "github-search:parameter-offload",
+      "status": "ok",
+      "total_count": 0,
+      "truncated": false
+    },
+    {
+      "checked_at": "2026-12-16T07:09:19Z",
+      "cursor_or_watermark": "2026-12-15T07:09:19Z",
+      "error_class": null,
+      "incomplete_results": false,
+      "records_seen": 1,
+      "returned_count": 1,
+      "source_id": "github-search:moe-cache",
+      "status": "ok",
+      "total_count": 1,
+      "truncated": false
+    }
+  ],
+  "window_end": "2026-12-16T07:09:19Z",
+  "window_start": "2026-12-15T07:09:19Z"
+}
