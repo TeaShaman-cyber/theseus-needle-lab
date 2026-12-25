@@ -1,0 +1,363 @@
+{
+  "candidates": [
+    {
+      "candidate_id": "bb56e54eec1c51f68c7417813c7441286786dffe253d2ee098e7421384ab076c",
+      "canonical_url": "https://github.com/bjornhandersson/tinylm",
+      "content_fingerprint": "commit:29987f2808717d91ee66d70a0f45024759526803",
+      "discovery_route": "github_search:tiny-model",
+      "entity_seen_in_previous_snapshot": false,
+      "matched_watch_lines": [
+        "tiny-model"
+      ],
+      "observed_at": "2026-12-25T20:04:39Z",
+      "published_or_pushed_at": "2026-12-25T19:35:45Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1510692742",
+      "source_id": "github-search:tiny-model",
+      "source_identity": "bjornhandersson/tinylm@main",
+      "title": "bjornhandersson/tinylm",
+      "upstream_revision": "29987f2808717d91ee66d70a0f45024759526803"
+    },
+    {
+      "candidate_id": "46bd864330ca0ee62b5bc2be49ef95ca7b81ed0be04ac2b346d98798b495045e",
+      "canonical_url": "https://github.com/imranbarbhuiya/aftertype",
+      "content_fingerprint": "commit:03d0c38a2125a04aeb8b119876c802ee2ca433d5",
+      "discovery_route": "github_search:tiny-model",
+      "entity_seen_in_previous_snapshot": false,
+      "matched_watch_lines": [
+        "tiny-model"
+      ],
+      "observed_at": "2026-12-25T20:04:39Z",
+      "published_or_pushed_at": "2026-12-25T19:11:51Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1511637582",
+      "source_id": "github-search:tiny-model",
+      "source_identity": "imranbarbhuiya/aftertype@main",
+      "title": "imranbarbhuiya/aftertype",
+      "upstream_revision": "03d0c38a2125a04aeb8b119876c802ee2ca433d5"
+    },
+    {
+      "candidate_id": "c813df524294ee43fdab5d5afb9aa54be4c2ac9eec69e13d50e54aad05ba20ef",
+      "canonical_url": "https://github.com/Marxist-Leninist/scagi-esp32",
+      "content_fingerprint": "commit:796e85e04f5aea64cc47709e0853caad3a81f637",
+      "discovery_route": "github_search:tiny-model",
+      "entity_seen_in_previous_snapshot": false,
+      "matched_watch_lines": [
+        "tiny-model"
+      ],
+      "observed_at": "2026-12-25T20:04:39Z",
+      "published_or_pushed_at": "2026-12-25T18:33:38Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1511273983",
+      "source_id": "github-search:tiny-model",
+      "source_identity": "Marxist-Leninist/scagi-esp32@main",
+      "title": "Marxist-Leninist/scagi-esp32",
+      "upstream_revision": "796e85e04f5aea64cc47709e0853caad3a81f637"
+    },
+    {
+      "candidate_id": "cb0dfb8566a362f439ef6b03250bf88564bff6d961fc83788590e2c0be5e84e2",
+      "canonical_url": "https://github.com/Eric-Lautanen/datasets",
+      "content_fingerprint": "commit:0463e9d6841cdd1b2fb239d9df6bf2fcbdaae791",
+      "discovery_route": "github_search:tiny-model",
+      "entity_seen_in_previous_snapshot": false,
+      "matched_watch_lines": [
+        "tiny-model"
+      ],
+      "observed_at": "2026-12-25T20:04:39Z",
+      "published_or_pushed_at": "2026-12-25T18:07:07Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1490652667",
+      "source_id": "github-search:tiny-model",
+      "source_identity": "Eric-Lautanen/datasets@main",
+      "title": "Eric-Lautanen/datasets",
+      "upstream_revision": "0463e9d6841cdd1b2fb239d9df6bf2fcbdaae791"
+    },
+    {
+      "candidate_id": "48d7a61e43b7f03d2e19ffe7f553971fdaacd1c69758c7f366935d005cc877da",
+      "canonical_url": "https://github.com/azeembootwala/VLM",
+      "content_fingerprint": "commit:d477bac9c4ca87e63655669c7f669f70439e9976",
+      "discovery_route": "github_search:tiny-model",
+      "entity_seen_in_previous_snapshot": false,
+      "matched_watch_lines": [
+        "tiny-model"
+      ],
+      "observed_at": "2026-12-25T20:04:39Z",
+      "published_or_pushed_at": "2026-12-25T15:16:06Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1511511171",
+      "source_id": "github-search:tiny-model",
+      "source_identity": "azeembootwala/VLM@main",
+      "title": "azeembootwala/VLM",
+      "upstream_revision": "d477bac9c4ca87e63655669c7f669f70439e9976"
+    },
+    {
+      "candidate_id": "a722cd6661020ecf02359a66b5023cccc867b53714c810fcc6043dc9922a0618",
+      "canonical_url": "https://github.com/igorignjatoviic/chat-gpt-2",
+      "content_fingerprint": "commit:cfceaff6d5645b34bdf2820a4bec56f3ac92a6ef",
+      "discovery_route": "github_search:tiny-model",
+      "entity_seen_in_previous_snapshot": false,
+      "matched_watch_lines": [
+        "tiny-model"
+      ],
+      "observed_at": "2026-12-25T20:04:39Z",
+      "published_or_pushed_at": "2026-12-25T13:41:38Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1483627979",
+      "source_id": "github-search:tiny-model",
+      "source_identity": "igorignjatoviic/chat-gpt-2@main",
+      "title": "igorignjatoviic/chat-gpt-2",
+      "upstream_revision": "cfceaff6d5645b34bdf2820a4bec56f3ac92a6ef"
+    },
+    {
+      "candidate_id": "aefc474e2a58631e1b1ebe054dc574018998c717abb39ddf6a1c1a4e36553633",
+      "canonical_url": "https://github.com/GabrielMassara/TinyGPT",
+      "content_fingerprint": "commit:a867d598488a95396841b92854e4000b5c18be58",
+      "discovery_route": "github_search:tiny-model",
+      "entity_seen_in_previous_snapshot": true,
+      "matched_watch_lines": [
+        "tiny-model"
+      ],
+      "observed_at": "2026-12-25T20:04:39Z",
+      "published_or_pushed_at": "2026-12-25T13:32:32Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1503551536",
+      "source_id": "github-search:tiny-model",
+      "source_identity": "GabrielMassara/TinyGPT@main",
+      "title": "GabrielMassara/TinyGPT",
+      "upstream_revision": "a867d598488a95396841b92854e4000b5c18be58"
+    },
+    {
+      "candidate_id": "a9055094abd996006397f77822f25964285eb00a07a7eb4ef5fef7397b4c2454",
+      "canonical_url": "https://github.com/liuyingchi-nju/Tiny-DeepSeekMoE",
+      "content_fingerprint": "commit:51734380d47ef20f0a692105c3d41347fb4ac6fa",
+      "discovery_route": "github_search:tiny-model",
+      "entity_seen_in_previous_snapshot": false,
+      "matched_watch_lines": [
+        "tiny-model"
+      ],
+      "observed_at": "2026-12-25T20:04:39Z",
+      "published_or_pushed_at": "2026-12-25T14:17:43Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1500449581",
+      "source_id": "github-search:tiny-model",
+      "source_identity": "liuyingchi-nju/Tiny-DeepSeekMoE@master",
+      "title": "liuyingchi-nju/Tiny-DeepSeekMoE",
+      "upstream_revision": "51734380d47ef20f0a692105c3d41347fb4ac6fa"
+    },
+    {
+      "candidate_id": "18338cc622531960d8e0b7e4b5d793d85bdb3320e89e9ca8e8a7c93074d339d7",
+      "canonical_url": "https://github.com/codewithlambert/naija-pidgin-lm",
+      "content_fingerprint": "commit:adb621a21aa394821da2e74e2703185b2a887c20",
+      "discovery_route": "github_search:tiny-model",
+      "entity_seen_in_previous_snapshot": false,
+      "matched_watch_lines": [
+        "tiny-model"
+      ],
+      "observed_at": "2026-12-25T20:04:39Z",
+      "published_or_pushed_at": "2026-12-25T11:28:21Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1502470565",
+      "source_id": "github-search:tiny-model",
+      "source_identity": "codewithlambert/naija-pidgin-lm@main",
+      "title": "codewithlambert/naija-pidgin-lm",
+      "upstream_revision": "adb621a21aa394821da2e74e2703185b2a887c20"
+    },
+    {
+      "candidate_id": "f8318582985de0acc53f4c6df12773cfe96fa6efed7bbd32184fd547ac967aee",
+      "canonical_url": "https://github.com/ANUcybernetics/llmcpu",
+      "content_fingerprint": "commit:d87fb3f7eb3644d405557668af0b1aca4cd0b070",
+      "discovery_route": "github_search:tiny-model",
+      "entity_seen_in_previous_snapshot": false,
+      "matched_watch_lines": [
+        "tiny-model"
+      ],
+      "observed_at": "2026-12-25T20:04:39Z",
+      "published_or_pushed_at": "2026-12-25T10:24:55Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1366944883",
+      "source_id": "github-search:tiny-model",
+      "source_identity": "ANUcybernetics/llmcpu@main",
+      "title": "ANUcybernetics/llmcpu",
+      "upstream_revision": "d87fb3f7eb3644d405557668af0b1aca4cd0b070"
+    },
+    {
+      "candidate_id": "a0077a1afb48413e777ba81ce38fe9a719a6e1bc7bb4c728e9ae7d6917d0298c",
+      "canonical_url": "https://github.com/p4ik/mlx-beam",
+      "content_fingerprint": "commit:8b6d8aec7ac288688cb78e36e47d5f79876d320f",
+      "discovery_route": "github_search:moe-cache",
+      "entity_seen_in_previous_snapshot": true,
+      "matched_watch_lines": [
+        "parameter-storage",
+        "sparse-execution"
+      ],
+      "observed_at": "2026-12-25T20:04:39Z",
+      "published_or_pushed_at": "2026-12-25T19:58:03Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1402978592",
+      "source_id": "github-search:moe-cache",
+      "source_identity": "p4ik/mlx-beam@main",
+      "title": "p4ik/mlx-beam",
+      "upstream_revision": "8b6d8aec7ac288688cb78e36e47d5f79876d320f"
+    },
+    {
+      "candidate_id": "bd233ca1b9d0c4e6284b91926d648574e0e661e2c43fa758aea13b84f5b0d510",
+      "canonical_url": "https://github.com/Koriolanus/polystrata-overlay",
+      "content_fingerprint": "commit:a007d6805cbda53cd01f1536a4e75950bae87f04",
+      "discovery_route": "github_search:moe-cache",
+      "entity_seen_in_previous_snapshot": false,
+      "matched_watch_lines": [
+        "parameter-storage",
+        "sparse-execution"
+      ],
+      "observed_at": "2026-12-25T20:04:39Z",
+      "published_or_pushed_at": "2026-12-25T19:26:30Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1511735193",
+      "source_id": "github-search:moe-cache",
+      "source_identity": "Koriolanus/polystrata-overlay@main",
+      "title": "Koriolanus/polystrata-overlay",
+      "upstream_revision": "a007d6805cbda53cd01f1536a4e75950bae87f04"
+    },
+    {
+      "candidate_id": "a9dc0d10158c701ea71d55b973bddd0e3e5a692dba8b104197f0959ada538e09",
+      "canonical_url": "https://github.com/YucelPeynirci/microMLX",
+      "content_fingerprint": "commit:44dfe138ce7f1370e3b7884aa841ccdd55e1a55d",
+      "discovery_route": "github_search:moe-cache",
+      "entity_seen_in_previous_snapshot": true,
+      "matched_watch_lines": [
+        "parameter-storage",
+        "sparse-execution"
+      ],
+      "observed_at": "2026-12-25T20:04:39Z",
+      "published_or_pushed_at": "2026-12-25T19:21:45Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1509874137",
+      "source_id": "github-search:moe-cache",
+      "source_identity": "YucelPeynirci/microMLX@main",
+      "title": "YucelPeynirci/microMLX",
+      "upstream_revision": "44dfe138ce7f1370e3b7884aa841ccdd55e1a55d"
+    },
+    {
+      "candidate_id": "3589b9651dd56f5adb1cf812c0fe16d81d44bb9c777965b39c563d15fcb4a34c",
+      "canonical_url": "https://github.com/randomdevtom/quarry",
+      "content_fingerprint": "commit:f8c4246becb73a21584d7384008faf6a7a1622ec",
+      "discovery_route": "github_search:moe-cache",
+      "entity_seen_in_previous_snapshot": false,
+      "matched_watch_lines": [
+        "parameter-storage",
+        "sparse-execution"
+      ],
+      "observed_at": "2026-12-25T20:04:39Z",
+      "published_or_pushed_at": "2026-12-25T14:56:33Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1466883787",
+      "source_id": "github-search:moe-cache",
+      "source_identity": "randomdevtom/quarry@main",
+      "title": "randomdevtom/quarry",
+      "upstream_revision": "f8c4246becb73a21584d7384008faf6a7a1622ec"
+    },
+    {
+      "candidate_id": "55839d4f4714e211fed9073f1816f539e3e448c91eb27bfcde6828471d81c949",
+      "canonical_url": "https://github.com/chenkekun/moe-serving-sim",
+      "content_fingerprint": "commit:4e0d062f507e051136a71e22267fbfa4cdd6fdca",
+      "discovery_route": "github_search:moe-cache",
+      "entity_seen_in_previous_snapshot": true,
+      "matched_watch_lines": [
+        "parameter-storage",
+        "sparse-execution"
+      ],
+      "observed_at": "2026-12-25T20:04:39Z",
+      "published_or_pushed_at": "2026-12-25T09:38:47Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1503230127",
+      "source_id": "github-search:moe-cache",
+      "source_identity": "chenkekun/moe-serving-sim@main",
+      "title": "chenkekun/moe-serving-sim",
+      "upstream_revision": "4e0d062f507e051136a71e22267fbfa4cdd6fdca"
+    }
+  ],
+  "collector_revision": "ebd4b653c9f69f07289e9be05a4949e3d10fa112",
+  "generated_at": "2026-12-25T20:04:39Z",
+  "prior_schema_version": "needle-watch-receipt-v0.2",
+  "run_id": "51840704416-attempt-1",
+  "schema_version": "needle-watch-receipt-v0.2",
+  "source_health": [
+    {
+      "checked_at": "2026-12-25T20:04:39Z",
+      "cursor_or_watermark": "2026-12-24T20:04:39Z",
+      "error_class": "ResultTruncated",
+      "incomplete_results": false,
+      "records_seen": 10,
+      "returned_count": 10,
+      "source_id": "github-search:tiny-model",
+      "status": "partial",
+      "total_count": 21,
+      "truncated": true
+    },
+    {
+      "checked_at": "2026-12-25T20:04:39Z",
+      "cursor_or_watermark": "2026-12-24T20:04:39Z",
+      "error_class": null,
+      "incomplete_results": false,
+      "records_seen": 0,
+      "returned_count": 0,
+      "source_id": "github-search:helper-model",
+      "status": "ok",
+      "total_count": 0,
+      "truncated": false
+    },
+    {
+      "checked_at": "2026-12-25T20:04:39Z",
+      "cursor_or_watermark": "2026-12-24T20:04:39Z",
+      "error_class": null,
+      "incomplete_results": false,
+      "records_seen": 0,
+      "returned_count": 0,
+      "source_id": "github-search:low-memory-training",
+      "status": "ok",
+      "total_count": 0,
+      "truncated": false
+    },
+    {
+      "checked_at": "2026-12-25T20:04:39Z",
+      "cursor_or_watermark": "2026-12-24T20:04:39Z",
+      "error_class": null,
+      "incomplete_results": false,
+      "records_seen": 0,
+      "returned_count": 0,
+      "source_id": "github-search:parameter-offload",
+      "status": "ok",
+      "total_count": 0,
+      "truncated": false
+    },
+    {
+      "checked_at": "2026-12-25T20:04:39Z",
+      "cursor_or_watermark": "2026-12-24T20:04:39Z",
+      "error_class": null,
+      "incomplete_results": false,
+      "records_seen": 5,
+      "returned_count": 5,
+      "source_id": "github-search:moe-cache",
+      "status": "ok",
+      "total_count": 5,
+      "truncated": false
+    }
+  ],
+  "window_end": "2026-12-25T20:04:39Z",
+  "window_start": "2026-12-24T20:04:39Z"
+}
