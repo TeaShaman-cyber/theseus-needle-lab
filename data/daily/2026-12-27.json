@@ -1,0 +1,363 @@
+{
+  "candidates": [
+    {
+      "candidate_id": "d7c938acddbe63bc4d6c95df787929805246325909a6c1e644fd4f8c508b4cc9",
+      "canonical_url": "https://github.com/Soccolo/tiny-gpt-from-scratch",
+      "content_fingerprint": "commit:50d89c32c4ee14d441062d303cebbde0df74153d",
+      "discovery_route": "github_search:tiny-model",
+      "entity_seen_in_previous_snapshot": false,
+      "matched_watch_lines": [
+        "tiny-model"
+      ],
+      "observed_at": "2026-12-27T19:07:06Z",
+      "published_or_pushed_at": "2026-12-27T18:42:26Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1389669568",
+      "source_id": "github-search:tiny-model",
+      "source_identity": "Soccolo/tiny-gpt-from-scratch@main",
+      "title": "Soccolo/tiny-gpt-from-scratch",
+      "upstream_revision": "50d89c32c4ee14d441062d303cebbde0df74153d"
+    },
+    {
+      "candidate_id": "eb18ef30eb955213fa2987ea25714d2dfc23da215689c957c2d6008c074ab2ea",
+      "canonical_url": "https://github.com/torstenalbrecht/mini-llm",
+      "content_fingerprint": "commit:0850c2960aca34ab02abbf4c6dcd74f7c662adb5",
+      "discovery_route": "github_search:tiny-model",
+      "entity_seen_in_previous_snapshot": false,
+      "matched_watch_lines": [
+        "tiny-model"
+      ],
+      "observed_at": "2026-12-27T19:07:06Z",
+      "published_or_pushed_at": "2026-12-27T18:32:29Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1508900364",
+      "source_id": "github-search:tiny-model",
+      "source_identity": "torstenalbrecht/mini-llm@main",
+      "title": "torstenalbrecht/mini-llm",
+      "upstream_revision": "0850c2960aca34ab02abbf4c6dcd74f7c662adb5"
+    },
+    {
+      "candidate_id": "569b960a51a75d7c748c2c7509e95d29c23059c4058dd6b56db09a2af4894a4a",
+      "canonical_url": "https://github.com/Eric-Lautanen/datasets",
+      "content_fingerprint": "commit:765d851bfe3a9b8f2c3fdf7d11a584884a9bed42",
+      "discovery_route": "github_search:tiny-model",
+      "entity_seen_in_previous_snapshot": true,
+      "matched_watch_lines": [
+        "tiny-model"
+      ],
+      "observed_at": "2026-12-27T19:07:06Z",
+      "published_or_pushed_at": "2026-12-27T18:57:04Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1490652667",
+      "source_id": "github-search:tiny-model",
+      "source_identity": "Eric-Lautanen/datasets@main",
+      "title": "Eric-Lautanen/datasets",
+      "upstream_revision": "765d851bfe3a9b8f2c3fdf7d11a584884a9bed42"
+    },
+    {
+      "candidate_id": "b5eb8969a14a90e38cb757a373b858b4d5443384b1b6f9210c7f1f47f9641955",
+      "canonical_url": "https://github.com/TeguiHD/tiny-model-poisoning",
+      "content_fingerprint": "commit:a3b4856f106af2afcc88c8ee400f1c5d03f1e4be",
+      "discovery_route": "github_search:tiny-model",
+      "entity_seen_in_previous_snapshot": false,
+      "matched_watch_lines": [
+        "tiny-model"
+      ],
+      "observed_at": "2026-12-27T19:07:06Z",
+      "published_or_pushed_at": "2026-12-27T17:30:15Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1513344264",
+      "source_id": "github-search:tiny-model",
+      "source_identity": "TeguiHD/tiny-model-poisoning@main",
+      "title": "TeguiHD/tiny-model-poisoning",
+      "upstream_revision": "a3b4856f106af2afcc88c8ee400f1c5d03f1e4be"
+    },
+    {
+      "candidate_id": "49db3e83c51b15de63e408f642204ac8d0df2c861e38fcd2ffe04e319d6f84a2",
+      "canonical_url": "https://github.com/VagrantAC/tiny-gpt-from-scratch",
+      "content_fingerprint": "commit:cae45f7b0a9afba0261ed7d59d1f3ab7b444334c",
+      "discovery_route": "github_search:tiny-model",
+      "entity_seen_in_previous_snapshot": true,
+      "matched_watch_lines": [
+        "tiny-model"
+      ],
+      "observed_at": "2026-12-27T19:07:06Z",
+      "published_or_pushed_at": "2026-12-27T17:28:00Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1506420546",
+      "source_id": "github-search:tiny-model",
+      "source_identity": "VagrantAC/tiny-gpt-from-scratch@master",
+      "title": "VagrantAC/tiny-gpt-from-scratch",
+      "upstream_revision": "cae45f7b0a9afba0261ed7d59d1f3ab7b444334c"
+    },
+    {
+      "candidate_id": "7c00e9e2150a29655001dd10589978a7fe6a6a4eb857f6eb70f7745a59e96561",
+      "canonical_url": "https://github.com/bjornhandersson/tinylm",
+      "content_fingerprint": "commit:f3bc297e1889ab9e4e41014449f7132bedeb1404",
+      "discovery_route": "github_search:tiny-model",
+      "entity_seen_in_previous_snapshot": false,
+      "matched_watch_lines": [
+        "tiny-model"
+      ],
+      "observed_at": "2026-12-27T19:07:06Z",
+      "published_or_pushed_at": "2026-12-27T18:49:26Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1510692742",
+      "source_id": "github-search:tiny-model",
+      "source_identity": "bjornhandersson/tinylm@main",
+      "title": "bjornhandersson/tinylm",
+      "upstream_revision": "f3bc297e1889ab9e4e41014449f7132bedeb1404"
+    },
+    {
+      "candidate_id": "caa74aa6fbd4166a875546ad1d4820f8110091d322151a254268567959a01059",
+      "canonical_url": "https://github.com/goabonga/flipper-llm",
+      "content_fingerprint": "commit:fe3e0756703d1d2e052866f35794f8712c516405",
+      "discovery_route": "github_search:tiny-model",
+      "entity_seen_in_previous_snapshot": false,
+      "matched_watch_lines": [
+        "tiny-model"
+      ],
+      "observed_at": "2026-12-27T19:07:06Z",
+      "published_or_pushed_at": "2026-12-27T16:54:10Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1513961661",
+      "source_id": "github-search:tiny-model",
+      "source_identity": "goabonga/flipper-llm@main",
+      "title": "goabonga/flipper-llm",
+      "upstream_revision": "fe3e0756703d1d2e052866f35794f8712c516405"
+    },
+    {
+      "candidate_id": "a966007ff8d7ce4d9664382561be26350e263a877a2661f65fa444ecd11e7225",
+      "canonical_url": "https://github.com/jenozblesson-dev/uk-aml-demo",
+      "content_fingerprint": "commit:81bb2df03d8c9162fa1a8e0bd95d2bdd70d27f70",
+      "discovery_route": "github_search:tiny-model",
+      "entity_seen_in_previous_snapshot": false,
+      "matched_watch_lines": [
+        "tiny-model"
+      ],
+      "observed_at": "2026-12-27T19:07:06Z",
+      "published_or_pushed_at": "2026-12-27T16:47:04Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1513660445",
+      "source_id": "github-search:tiny-model",
+      "source_identity": "jenozblesson-dev/uk-aml-demo@main",
+      "title": "jenozblesson-dev/uk-aml-demo",
+      "upstream_revision": "81bb2df03d8c9162fa1a8e0bd95d2bdd70d27f70"
+    },
+    {
+      "candidate_id": "4747ef6f8330bed2dcb66b55bdf5cdf1a89d515acf40adeea93a8bb3ee0d1bfc",
+      "canonical_url": "https://github.com/yusiwen/TinyLLM",
+      "content_fingerprint": "commit:739ff26e16ba0220756c6d628fe3b208ceafd8b1",
+      "discovery_route": "github_search:tiny-model",
+      "entity_seen_in_previous_snapshot": false,
+      "matched_watch_lines": [
+        "tiny-model"
+      ],
+      "observed_at": "2026-12-27T19:07:06Z",
+      "published_or_pushed_at": "2026-12-27T16:46:42Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1501606929",
+      "source_id": "github-search:tiny-model",
+      "source_identity": "yusiwen/TinyLLM@master",
+      "title": "yusiwen/TinyLLM",
+      "upstream_revision": "739ff26e16ba0220756c6d628fe3b208ceafd8b1"
+    },
+    {
+      "candidate_id": "84766f0b0eb71c2b44a74f2201dcaaaee581074590416672725a96894ca623a1",
+      "canonical_url": "https://github.com/MuhammadHadi1111/tiny-brain",
+      "content_fingerprint": "commit:6ce4efd61e1c08a8f5a0ace8d5cf1abab34b8997",
+      "discovery_route": "github_search:tiny-model",
+      "entity_seen_in_previous_snapshot": false,
+      "matched_watch_lines": [
+        "tiny-model"
+      ],
+      "observed_at": "2026-12-27T19:07:06Z",
+      "published_or_pushed_at": "2026-12-27T16:38:53Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1514002127",
+      "source_id": "github-search:tiny-model",
+      "source_identity": "MuhammadHadi1111/tiny-brain@main",
+      "title": "MuhammadHadi1111/tiny-brain",
+      "upstream_revision": "6ce4efd61e1c08a8f5a0ace8d5cf1abab34b8997"
+    },
+    {
+      "candidate_id": "e2b3e112936e8ea0f3244e4765f7c38f43f392cf492b8cb10512f0dd64f385c2",
+      "canonical_url": "https://github.com/arunniperk/radeon-foundry",
+      "content_fingerprint": "commit:31d90aa0a6e4db2f25919062482f6cfa96814d8b",
+      "discovery_route": "github_search:moe-cache",
+      "entity_seen_in_previous_snapshot": false,
+      "matched_watch_lines": [
+        "parameter-storage",
+        "sparse-execution"
+      ],
+      "observed_at": "2026-12-27T19:07:06Z",
+      "published_or_pushed_at": "2026-12-27T16:27:53Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1507148145",
+      "source_id": "github-search:moe-cache",
+      "source_identity": "arunniperk/radeon-foundry@main",
+      "title": "arunniperk/radeon-foundry",
+      "upstream_revision": "31d90aa0a6e4db2f25919062482f6cfa96814d8b"
+    },
+    {
+      "candidate_id": "0cbfe57f6ed7cb44764075faebd0d6fc1279c129d69e7f90fc8437c0514c3825",
+      "canonical_url": "https://github.com/yairpatch/flyweight",
+      "content_fingerprint": "commit:ad38e1ee8198ffb71f130993d1b5b478115af31f",
+      "discovery_route": "github_search:moe-cache",
+      "entity_seen_in_previous_snapshot": true,
+      "matched_watch_lines": [
+        "parameter-storage",
+        "sparse-execution"
+      ],
+      "observed_at": "2026-12-27T19:07:06Z",
+      "published_or_pushed_at": "2026-12-27T10:53:25Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1304040894",
+      "source_id": "github-search:moe-cache",
+      "source_identity": "yairpatch/flyweight@main",
+      "title": "yairpatch/flyweight",
+      "upstream_revision": "ad38e1ee8198ffb71f130993d1b5b478115af31f"
+    },
+    {
+      "candidate_id": "1b72842b89e696b87a2f67d2fc55dfda5cd84773565b58fa17f4ffbe18d4c8bb",
+      "canonical_url": "https://github.com/chenkekun/moe-serving-sim",
+      "content_fingerprint": "commit:1af9707d8ec1d8ff04cfe29dbdd56034260172ff",
+      "discovery_route": "github_search:moe-cache",
+      "entity_seen_in_previous_snapshot": true,
+      "matched_watch_lines": [
+        "parameter-storage",
+        "sparse-execution"
+      ],
+      "observed_at": "2026-12-27T19:07:06Z",
+      "published_or_pushed_at": "2026-12-27T09:34:56Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1503230127",
+      "source_id": "github-search:moe-cache",
+      "source_identity": "chenkekun/moe-serving-sim@main",
+      "title": "chenkekun/moe-serving-sim",
+      "upstream_revision": "1af9707d8ec1d8ff04cfe29dbdd56034260172ff"
+    },
+    {
+      "candidate_id": "ad630a2665e2d8fe6dd85ebeb1cd9c21e079af20e5650b2832896da173e2d9b1",
+      "canonical_url": "https://github.com/marfrit/arcint",
+      "content_fingerprint": "commit:af83421583e4480266a9c2d2c97312ffbca792a5",
+      "discovery_route": "github_search:moe-cache",
+      "entity_seen_in_previous_snapshot": true,
+      "matched_watch_lines": [
+        "parameter-storage",
+        "sparse-execution"
+      ],
+      "observed_at": "2026-12-27T19:07:06Z",
+      "published_or_pushed_at": "2026-12-27T11:24:22Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1350413310",
+      "source_id": "github-search:moe-cache",
+      "source_identity": "marfrit/arcint@main",
+      "title": "marfrit/arcint",
+      "upstream_revision": "af83421583e4480266a9c2d2c97312ffbca792a5"
+    },
+    {
+      "candidate_id": "86cd45cf0fb49c7a76bc64d86f41acf8d1ce15f2338a89ed77c714d26b290602",
+      "canonical_url": "https://github.com/p4ik/mlx-beam",
+      "content_fingerprint": "commit:4f2abf45ba80a56f4baa8483bc12961f763d7f96",
+      "discovery_route": "github_search:moe-cache",
+      "entity_seen_in_previous_snapshot": true,
+      "matched_watch_lines": [
+        "parameter-storage",
+        "sparse-execution"
+      ],
+      "observed_at": "2026-12-27T19:07:06Z",
+      "published_or_pushed_at": "2026-12-26T23:51:42Z",
+      "seen_in_previous_snapshot": false,
+      "source_class": "github_repo",
+      "source_entity_id": "github-repo:1402978592",
+      "source_id": "github-search:moe-cache",
+      "source_identity": "p4ik/mlx-beam@main",
+      "title": "p4ik/mlx-beam",
+      "upstream_revision": "4f2abf45ba80a56f4baa8483bc12961f763d7f96"
+    }
+  ],
+  "collector_revision": "30ca0ccca481b0081bcb3b8791ff373808fe6836",
+  "generated_at": "2026-12-27T19:07:06Z",
+  "prior_schema_version": "needle-watch-receipt-v0.2",
+  "run_id": "52157156598-attempt-1",
+  "schema_version": "needle-watch-receipt-v0.2",
+  "source_health": [
+    {
+      "checked_at": "2026-12-27T19:07:06Z",
+      "cursor_or_watermark": "2026-12-26T19:07:06Z",
+      "error_class": "ResultTruncated",
+      "incomplete_results": false,
+      "records_seen": 10,
+      "returned_count": 10,
+      "source_id": "github-search:tiny-model",
+      "status": "partial",
+      "total_count": 29,
+      "truncated": true
+    },
+    {
+      "checked_at": "2026-12-27T19:07:06Z",
+      "cursor_or_watermark": "2026-12-26T19:07:06Z",
+      "error_class": null,
+      "incomplete_results": false,
+      "records_seen": 0,
+      "returned_count": 0,
+      "source_id": "github-search:helper-model",
+      "status": "ok",
+      "total_count": 0,
+      "truncated": false
+    },
+    {
+      "checked_at": "2026-12-27T19:07:06Z",
+      "cursor_or_watermark": "2026-12-26T19:07:06Z",
+      "error_class": null,
+      "incomplete_results": false,
+      "records_seen": 0,
+      "returned_count": 0,
+      "source_id": "github-search:low-memory-training",
+      "status": "ok",
+      "total_count": 0,
+      "truncated": false
+    },
+    {
+      "checked_at": "2026-12-27T19:07:06Z",
+      "cursor_or_watermark": "2026-12-26T19:07:06Z",
+      "error_class": null,
+      "incomplete_results": false,
+      "records_seen": 0,
+      "returned_count": 0,
+      "source_id": "github-search:parameter-offload",
+      "status": "ok",
+      "total_count": 0,
+      "truncated": false
+    },
+    {
+      "checked_at": "2026-12-27T19:07:06Z",
+      "cursor_or_watermark": "2026-12-26T19:07:06Z",
+      "error_class": null,
+      "incomplete_results": false,
+      "records_seen": 5,
+      "returned_count": 5,
+      "source_id": "github-search:moe-cache",
+      "status": "ok",
+      "total_count": 5,
+      "truncated": false
+    }
+  ],
+  "window_end": "2026-12-27T19:07:06Z",
+  "window_start": "2026-12-26T19:07:06Z"
+}
